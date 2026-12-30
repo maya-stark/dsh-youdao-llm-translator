@@ -6,6 +6,7 @@
 
 - GitHub：<https://github.com/maya-stark/dsh-youdao-llm-translator>
 - npm：<https://www.npmjs.com/package/dsh-youdao-llm-translator>
+- GitHub Release：<https://github.com/maya-stark/dsh-youdao-llm-translator/releases/tag/v1.1.0>（附 npm 同款 tarball，SHA-256 `200458b13882aa18f744a77461389aad862ce614787b2e77580110854659b4a7`）
 - 默认分支：`main`
 - 市场分类：`ui`
 - 市场收录条目：[market-entry.yml](market-entry.yml)
@@ -34,6 +35,8 @@ dshmarket 的插件列表来自 `awesome-dsh-plugin/awesome-dsh-plugin`，不是
 
 1. 更新 `package.json` 版本与 `CHANGELOG.md`。
 2. 运行 `npm run check`、`npm test`、`npm pack --dry-run`。
-3. 提交并推送 `main`，创建对应版本 tag 和 GitHub Release（可选）。
+3. 提交并推送 `main`，创建对应版本 tag。
 4. 运行 `npm publish --access public`。
 5. 验证 `npm view dsh-youdao-llm-translator version dist.tarball`，并在干净 profile 中安装验证。
+6. 创建 GitHub Release，附上 npm 同款 tarball 和校验值（默认发布计划包含 GitHub Release）。
+7. 仓库创建满 1 天后，向 `awesome-dsh-plugin` 提交 dshmarket 收录 PR。
