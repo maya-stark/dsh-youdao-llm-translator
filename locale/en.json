@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Youdao word-selection translation",
+    "description": "Select text anywhere in DeepSeek Harness and click the floating button to translate it with Youdao's large-model API (Lite or Pro). Results support click-to-copy, pinning and dragging, show the token usage for the translation, and reuse a 10-minute in-memory cache for identical requests. Before use, register or sign in on the Youdao Zhiyun AI Open Platform, create an app with the large-model translation service enabled, and get its App ID and App Secret; selected text is sent to Youdao.",
+    "detail": "docs/DETAIL.md"
+  }
+}

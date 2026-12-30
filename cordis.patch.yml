@@ -1,0 +1,4 @@
+- insert:
+    - id: dsh-youdao-llm-translator
+      name: dsh-youdao-llm-translator
+      config: {}
